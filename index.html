@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Mashrur Rashid · Mining Engineer</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -757,7 +758,7 @@ setTimeout(type,900);
 const rvObs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis')}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
 
-// ── COUNTERS ──────────────────────────────────
+// ── COUNTERS ───────���──────────────────────────
 const cObs=new IntersectionObserver(e=>e.forEach(x=>{
   if(x.isIntersecting&&!x.target.dataset.done){x.target.dataset.done=1;const t=+x.target.dataset.t;let n=0;const i=setInterval(()=>{n=Math.min(n+1,t);x.target.textContent=n;if(n>=t)clearInterval(i)},60)}
 }),{threshold:.5});
